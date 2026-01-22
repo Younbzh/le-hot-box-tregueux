@@ -1,284 +1,279 @@
-// 📁 src/config/siteConfig.ts - LE LOKAL PAU
+// 📁 src/config/siteConfig.ts - HOT BOX TRÉGUEUX
 export const siteConfig = {
-  clubName: "Le Lokal",
-  city: "Pau",
-  positioning: "Complexe libertin 3 en 1 • Sauna + Cinéma + Sex-shop • 250 m² au cœur de Pau",
+  clubName: "Hot Box",
+  city: "Trégueux - Saint-Brieuc",
+  positioning: "Temple du plaisir en Bretagne • 500 m² • Toutes orientations bienvenues",
   accentMode: "dark" as "dark" | "light",
 
   tone: {
     keywords: [
-      "tolérant",
-      "propre",
-      "convivial",
-      "accueillant",
-      "authentique",
+      "inclusif",
+      "vibrant",
       "respectueux",
-      "chaleureux"
+      "audacieux",
+      "tolérant",
+      "convivial",
+      "festif"
     ],
     promise:
-      "Le Lokal est un complexe unique à Pau qui réunit un sex-shop, un cinéma permanent et un sauna-balnéo de 250 m² dans un cadre authentique où la pierre apparente est superbement mise en valeur. Un lieu tolérant envers toutes les sexualités où règne la propreté et la convivialité.",
+      "Prépare-toi à plonger dans un monde de délices sensuels et de rencontres épanouissantes au Hot Box, le club libertin le plus vibrant de Bretagne. Sur 500 m², notre établissement te promet une expérience inoubliable où l'hétéro, le gay, le bi et toutes les orientations sexuelles sont célébrées. Le respect est sacré et le partage est un art.",
   },
 
   hero: {
-    title: "Bienvenue au Lokal",
-    subtitle: "Complexe Libertin à Pau",
-    tagline: "\"3 en 1 : Sex-shop • Cinéma • Sauna de 250 m²\"",
-    description: "Le seul complexe complet de Pau alliant shopping coquin, cinéma pour adultes et espace balnéo",
-    cta: "Découvrir Le Lokal"
+    title: "Bienvenue au Hot Box",
+    subtitle: "Temple du Plaisir en Bretagne",
+    tagline: "\"Venez comme vous êtes :-p\"",
+    description: "500 m² d'espace libertin avec grande piscine, salle de mousse et toutes orientations bienvenues",
+    cta: "Découvrir le Temple"
   },
 
   audience: {
-    primary: "Toutes tendances",
-    secondary: "Couples et hommes seuls",
-    tertiary: "Clientèle masculine les mercredi et dimanche",
-    philosophy: "Au Lokal, toutes les sexualités se croisent dans le respect et la tolérance. Que vous soyez en couple, homme seul, gay, bi, hétéro ou curious, vous êtes les bienvenus dans notre espace convivial et propre. Une atmosphère chaleureuse où chacun peut s'exprimer librement."
+    primary: "Toutes orientations",
+    secondary: "Hétéro • Gay • Bi • Curious",
+    tertiary: "Couples, hommes et femmes seuls",
+    philosophy: "Au Hot Box, toutes les orientations sexuelles sont célébrées dans un esprit de liberté totale. Que tu sois hétéro, gay, bi ou simplement curieux(se), que tu sois en couple ou seul(e), tu trouveras ici un espace où le respect est sacré et le partage est un art. Une ambiance enivrante de liberté d'esprit règne en ce temple du plaisir breton."
   },
 
   spaces: [
     {
-      title: "Grand Hammam",
+      title: "Grande Piscine",
+      emoji: "🏊",
+      description: "Avec écran de projection géant",
+      details: "La star du Hot Box ! Une grande piscine unique en Bretagne avec écran de projection pour une ambiance immersive. Le kiffe total selon nos clients !"
+    },
+    {
+      title: "Salle de Mousse",
+      emoji: "🫧",
+      description: "Soirées mousse régulières",
+      details: "Salle dédiée aux soirées mousse festives pour des moments de folie collective dans une ambiance déjantée"
+    },
+    {
+      title: "Hammam",
       emoji: "💨",
-      description: "Capacité 25 personnes à 43°C",
-      details: "Hammam spacieux avec diffuseur d'huiles essentielles aromatiques pour une expérience luxueuse et relaxante"
+      description: "Vapeur et chaleur humide",
+      details: "Hammam spacieux pour se détendre et faire monter la température dans une atmosphère sensuelle"
     },
     {
       title: "Sauna Sec",
       emoji: "🔥",
-      description: "Accueille jusqu'à 10 personnes",
-      details: "Sauna traditionnel à chaleur sèche pour des moments de détente intense entre amis"
+      description: "Chaleur sèche intense",
+      details: "Sauna traditionnel pour une détente profonde et des rencontres chaleureuses"
     },
     {
-      title: "Piscine à Bulles & Jacuzzi",
+      title: "Jacuzzi",
       emoji: "🌊",
-      description: "10 000 litres d'eau",
-      details: "Grande piscine avec jacuzzi intégré et pédiluve pour une hygiène optimale"
+      description: "Bain à remous bouillonnant",
+      details: "Jacuzzi/bain à remous pour des moments de relaxation et de complicité"
     },
     {
-      title: "10 Cabines Climatisées",
+      title: "Labyrinthe Sombre",
+      emoji: "🌑",
+      description: "Zone très obscure",
+      details: "Labyrinthe plongé dans le noir pour explorer vos sens et vivre des rencontres mystérieuses"
+    },
+    {
+      title: "Cabines Équipées",
       emoji: "🚪",
-      description: "Confortablement équipées",
-      details: "Cabines privées climatisées pour plus d'intimité avec gel et préservatifs à disposition"
+      description: "Multiples espaces privés",
+      details: "Cabines bien équipées et confortables pour plus d'intimité et de liberté"
     },
     {
-      title: "Zone Cruising",
-      emoji: "🔒",
-      description: "Espace de rencontres",
-      details: "Zone dédiée aux rencontres spontanées dans un environnement propre et respectueux"
+      title: "Backroom & Sling",
+      emoji: "⛓️",
+      description: "Espaces hard",
+      details: "Backroom avec sling et glory holes pour les plus audacieux qui veulent pousser l'expérience"
     },
     {
-      title: "Sex-shop",
-      emoji: "🛍️",
-      description: "Shopping coquin",
-      details: "Boutique glamour et ludique avec produits sexy dans une atmosphère de confiance"
-    },
-    {
-      title: "Cinéma Permanent",
-      emoji: "🎬",
-      description: "Films pour adultes",
-      details: "Salle de projection permanente pour des moments de détente visuelle"
+      title: "Salle TV/Vidéo",
+      emoji: "📺",
+      description: "Projection continue",
+      details: "Salle de projection pour se détendre visuellement entre deux moments chauds"
     },
     {
       title: "Bar",
-      emoji: "🥤",
-      description: "Boissons sans alcool",
-      details: "Espace convivial pour se rafraîchir et faire connaissance"
+      emoji: "🍹",
+      description: "Boissons rafraîchissantes",
+      details: "Bar convivial pour se désaltérer et faire connaissance dans une ambiance décontractée"
     },
     {
-      title: "Fumoir",
-      emoji: "💨",
-      description: "Espace fumeurs",
-      details: "Zone dédiée aux amateurs de tabac"
+      title: "Hot Shop",
+      emoji: "🛍️",
+      description: "Sex-shop intégré",
+      details: "Boutique coquine sur place pour tous vos besoins et envies"
     }
   ],
 
   values: [
-    { text: "Complexe 3 en 1", icon: "🏪" },
-    { text: "250 m² balnéo", icon: "🏢" },
-    { text: "Propreté reconnue", icon: "✨" },
-    { text: "Toutes tendances", icon: "🌈" },
-    { text: "Tarif unique 18€", icon: "💰" }
+    { text: "500 m² d'espaces", icon: "🏢" },
+    { text: "Toutes orientations", icon: "🌈" },
+    { text: "Grande piscine", icon: "🏊" },
+    { text: "Salle de mousse", icon: "🫧" },
+    { text: "Temple du plaisir", icon: "🔥" }
   ],
 
   dressCode: {
-    ladies: "Tenue libre - Serviette fournie à l'entrée",
-    gentlemen: "Tenue libre - Serviette fournie à l'entrée",
-    spirit: "Au Lokal, l'ambiance est décontractée et tolérante. Venez comme vous êtes, une serviette vous sera fournie. L'essentiel est le respect mutuel."
+    ladies: "Venez comme vous êtes ! Tenue libre et décontractée",
+    gentlemen: "Venez comme vous êtes ! Tenue libre et décontractée",
+    spirit: "Au Hot Box, la philosophie c'est 'Venez comme vous êtes :-p'. Pas de dress code strict, l'essentiel est d'être à l'aise et respectueux. Une serviette sera fournie."
   },
-
-  weeklySchedule: [
-    {
-      day: "Lundi",
-      hours: "13h - 20h",
-      orientation: "Toutes tendances",
-      theme: "Mixte et convivial",
-      description: "Ouvert à tous dans une ambiance chaleureuse"
-    },
-    {
-      day: "Mardi",
-      hours: "13h - 20h",
-      orientation: "Toutes tendances",
-      theme: "Mixte et convivial",
-      description: "Accueil de toutes les sexualités"
-    },
-    {
-      day: "Mercredi",
-      hours: "13h - 20h",
-      orientation: "100% Masculin",
-      theme: "Journée gay",
-      description: "Réservé à la clientèle masculine"
-    },
-    {
-      day: "Jeudi",
-      hours: "13h - 00h",
-      orientation: "Toutes tendances",
-      theme: "Soirée prolongée mixte",
-      description: "Ouverture jusqu'à minuit pour profiter plus longtemps"
-    },
-    {
-      day: "Vendredi",
-      hours: "13h - 02h",
-      orientation: "Toutes tendances",
-      theme: "Week-end commence !",
-      description: "Ouverture jusqu'à 2h du matin pour lancer le week-end"
-    },
-    {
-      day: "Samedi",
-      hours: "13h - 02h",
-      orientation: "Toutes tendances",
-      theme: "Grande soirée mixte",
-      description: "La soirée phare de la semaine jusqu'à 2h"
-    },
-    {
-      day: "Dimanche",
-      hours: "13h - 20h",
-      orientation: "100% Masculin",
-      theme: "Après-midi gay",
-      description: "Réservé à la clientèle masculine"
-    }
-  ],
 
   events: [
     {
-      title: "Soirées Toutes Tendances",
-      schedule: "Lundi, Mardi, Jeudi, Vendredi, Samedi",
-      description: "Ouvert à tous : couples, hommes, femmes, toutes orientations",
-      atmosphere: "Ambiance mixte où toutes les sexualités se croisent dans le respect et la tolérance"
+      title: "Soirées Mousse",
+      schedule: "Régulièrement - Consulter le site",
+      description: "Les soirées phares du Hot Box !",
+      atmosphere: "Ambiance festive et déjantée dans la salle de mousse pour des moments de folie collective"
     },
     {
-      title: "Journées 100% Masculines",
-      schedule: "Mercredi & Dimanche 13h-20h",
-      description: "Réservé à la clientèle masculine gay et bi",
-      atmosphere: "Espace dédié aux hommes dans une ambiance conviviale et respectueuse"
+      title: "Soirées à Thème",
+      schedule: "Événements spéciaux réguliers",
+      description: "Thématiques variées tout au long de l'année",
+      atmosphere: "Soirées spéciales pour pimenter l'expérience et créer des événements mémorables"
     },
     {
-      title: "Week-ends Prolongés",
-      schedule: "Vendredi & Samedi jusqu'à 2h",
-      description: "Ouverture étendue pour profiter pleinement",
-      atmosphere: "Les grandes soirées du Lokal avec ambiance festive jusqu'au bout de la nuit"
+      title: "Dimanches Animés",
+      schedule: "Chaque dimanche",
+      description: "Très fréquenté - Ambiance dynamique",
+      atmosphere: "Le dimanche est le jour le plus animé de la semaine au Hot Box avec une forte affluence"
     },
     {
-      title: "Complexe Complet",
-      schedule: "Tous les jours d'ouverture",
-      description: "Accès au sex-shop, cinéma et sauna",
-      atmosphere: "Trois expériences en un seul lieu pour une visite complète"
+      title: "Mardi Prolongé",
+      schedule: "Mardi jusqu'à 01h",
+      description: "Ouverture prolongée en milieu de semaine",
+      atmosphere: "Profitez d'une soirée étendue le mardi pour décompresser en semaine"
+    },
+    {
+      title: "Week-ends jusqu'à 2h",
+      schedule: "Vendredi & Samedi",
+      description: "Ouverture jusqu'à 2h du matin",
+      atmosphere: "Les grandes soirées du week-end pour profiter pleinement du temple du plaisir"
     }
   ],
 
   pricing: {
-    standard: [
-      { label: "Homme seul", price: "18€", note: "Tarif unique" },
-      { label: "Couple", price: "18€", note: "Pour deux personnes" }
+    mardi: [
+      { label: "Couple", price: "30€", note: "Toute la soirée" },
+      { label: "Homme seul", price: "30€ / 50€", note: "50€ après transition" },
+      { label: "Femme seule", price: "15€", note: "Tarif unique" }
     ],
-    includes: "Accès complet au sauna-balnéo 250 m² • Serviette fournie • Gel et préservatifs • Vestiaires sécurisés • Bar (boissons sans alcool)"
+    vendredi: [
+      { label: "Couple", price: "30€", note: "Soirée complète" },
+      { label: "Homme seul", price: "30€", note: "Tarif unique" },
+      { label: "Femme seule", price: "15€", note: "Tarif unique" }
+    ],
+    samedi: [
+      { label: "Couple", price: "30€ / 40€", note: "40€ après transition" },
+      { label: "Homme seul", price: "30€ / 50€", note: "50€ après transition" },
+      { label: "Femme seule", price: "15€", note: "Tarif unique" }
+    ],
+    includes: "Vestiaires sécurisés • Casiers • Préservatifs et gels à disposition • Accès à tous les espaces • Bar avec boissons"
   },
 
   contact: {
     address: {
-      street: "3 rue Duboué",
-      city: "64000 Pau",
-      region: "Pyrénées-Atlantiques",
-      access: "Centre-ville de Pau"
+      street: "15 Avenue Pierre Mendès France",
+      city: "22950 Trégueux",
+      region: "Côtes-d'Armor - Bretagne",
+      access: "Près de Saint-Brieuc"
     },
-    phone: "05 59 84 69 85",
-    email: "contact@le-lokal.fr",
-    website: "www.le-lokal.fr",
+    phone: "02 96 73 61 19",
+    email: "contact@hot-box.fr",
+    website: "www.hot-box.fr",
     hours: [
-      { day: "Lundi - Mardi", time: "13h - 20h (Toutes tendances)" },
-      { day: "Mercredi", time: "13h - 20h (100% Masculin)" },
-      { day: "Jeudi", time: "13h - 00h (Toutes tendances)" },
-      { day: "Vendredi - Samedi", time: "13h - 02h (Toutes tendances)" },
-      { day: "Dimanche", time: "13h - 20h (100% Masculin)" }
+      { day: "Lundi", time: "12h - 22h" },
+      { day: "Mardi", time: "12h - 01h (Prolongée)" },
+      { day: "Mercredi", time: "12h - 22h" },
+      { day: "Jeudi", time: "12h - 22h" },
+      { day: "Vendredi", time: "14h - 02h" },
+      { day: "Samedi", time: "14h/15h - 02h" },
+      { day: "Dimanche", time: "14h - 22h (Très fréquenté)" }
     ],
-    parking: "Centre-ville de Pau"
+    parking: "Parking sur place"
   },
 
   highlights: [
-    "Complexe unique 3 en 1 à Pau",
-    "Sex-shop glamour et ludique",
-    "Cinéma permanent pour adultes",
-    "Sauna-balnéo de 250 m²",
-    "Grand hammam 25 personnes avec huiles essentielles",
-    "Sauna sec capacité 10 personnes",
-    "Piscine à bulles 10 000 litres + jacuzzi",
-    "Pédiluve pour hygiène optimale",
-    "10 cabines climatisées confortables",
-    "Zone cruising dédiée",
-    "Vestiaires séparés (idéal couples)",
-    "Pierre apparente mise en valeur",
-    "Propreté irréprochable reconnue",
-    "Accueil chaleureux du patron",
-    "Tolérance envers toutes sexualités",
-    "Tarif unique 18€ sans discrimination",
-    "Bar avec boissons sans alcool",
-    "Fumoir à disposition",
-    "Gel et préservatifs partout",
-    "Ambiance conviviale et respectueuse"
+    "Le club libertin le plus vibrant de Bretagne",
+    "500 m² d'espaces dédiés au plaisir",
+    "Temple du plaisir : venez comme vous êtes !",
+    "Grande piscine avec écran de projection géant",
+    "Salle de mousse pour soirées festives",
+    "Toutes orientations sexuelles célébrées",
+    "Hétéro, Gay, Bi et toutes identités bienvenues",
+    "Respect sacré et partage comme un art",
+    "Décoration contemporaine et soignée",
+    "Ambiance feutrée et liberté d'esprit",
+    "Hammam spacieux",
+    "Sauna sec",
+    "Jacuzzi/Bain à remous",
+    "Labyrinthe très sombre pour explorer vos sens",
+    "Backroom avec sling",
+    "Glory holes",
+    "Salle TV/vidéo",
+    "Bar convivial",
+    "Hot Shop (sex-shop intégré)",
+    "Vestiaires sécurisés et casiers",
+    "Préservatifs et gels partout",
+    "Soirées à thème régulières",
+    "Clientèle variée de tous horizons",
+    "Ambiance conviviale et décontractée",
+    "Propreté reconnue",
+    "Dimanches très animés"
   ],
 
   features: [
-    "Hammam 43°C (25 pers.)",
-    "Sauna sec (10 pers.)",
-    "Piscine 10 000L + jacuzzi",
-    "Pédiluve",
-    "10 cabines climatisées",
-    "Zone cruising",
-    "Sex-shop",
-    "Cinéma permanent",
-    "Bar (sans alcool)",
-    "Fumoir",
-    "Vestiaires séparés",
-    "Pierre apparente"
+    "Grande piscine avec écran",
+    "Salle de mousse",
+    "Hammam",
+    "Sauna sec",
+    "Jacuzzi",
+    "Labyrinthe sombre",
+    "Multiples cabines",
+    "Backroom",
+    "Sling",
+    "Glory holes",
+    "Salle TV/vidéo",
+    "Bar",
+    "Hot Shop",
+    "Vestiaires sécurisés",
+    "Casiers",
+    "Douches",
+    "Préservatifs & gels"
   ],
 
-  complex3in1: {
-    title: "Un complexe unique à Pau",
-    description: "Le Lokal est le seul établissement de Pau à proposer trois expériences en un seul lieu : un sex-shop glamour pour vos achats coquins, un cinéma permanent pour adultes, et un sauna-balnéo de 250 m² superbement aménagé. Une révolution dans le shopping et le divertissement coquin palois !",
-    spaces: [
+  templePhilosophy: {
+    title: "Le Temple du Plaisir en Bretagne",
+    description: "Le Hot Box n'est pas qu'un simple sauna ou club libertin - c'est un véritable temple dédié au plaisir sous toutes ses formes. Dans cet espace de 500 m², toutes les orientations sexuelles sont non seulement acceptées mais célébrées. L'esprit qui règne ici est celui de la liberté totale : liberté d'être soi-même, liberté d'explorer, liberté de partager. Le respect est la valeur sacrée qui guide chaque interaction, et le partage est élevé au rang d'art.",
+    values: [
       {
-        name: "Sex-shop",
-        icon: "🛍️",
-        description: "Boutique sexy, glamour et ludique dans une atmosphère de confiance"
+        icon: "🌈",
+        title: "Inclusivité totale",
+        description: "Hétéro, gay, bi, trans, curious : tous sont les bienvenus"
       },
       {
-        name: "Cinéma",
-        icon: "🎬",
-        description: "Projection permanente de films pour adultes"
+        icon: "🙏",
+        title: "Respect sacré",
+        description: "Le respect mutuel est la valeur fondamentale du temple"
       },
       {
-        name: "Sauna-Balnéo",
-        icon: "💦",
-        description: "250 m² d'espaces bien-être et de rencontres"
+        icon: "🎨",
+        title: "Partage comme un art",
+        description: "Le partage et l'échange sont célébrés et encouragés"
+      },
+      {
+        icon: "✨",
+        title: "Liberté d'esprit",
+        description: "Une ambiance enivrante où chacun peut être authentique"
       }
     ]
   },
 
   strategy: {
     goal:
-      "Mettre en avant le concept unique du complexe 3 en 1 (sex-shop + cinéma + sauna), les 250 m² de balnéo avec grand hammam et piscine, la programmation mixte/masculine, la propreté reconnue et le tarif unique égalitaire de 18€.",
+      "Mettre en avant le concept unique du 'Temple du Plaisir' avec ses 500 m², l'inclusivité totale (toutes orientations célébrées), la grande piscine avec écran, la salle de mousse et l'esprit de liberté et de respect qui règne au Hot Box.",
     explanation:
-      "Une présentation qui valorise l'unicité du concept tout-en-un, la tolérance envers toutes les sexualités, la qualité des installations (hammam 25 pers., piscine 10 000L) et l'accueil chaleureux dans un cadre authentique avec pierres apparentes.",
+      "Une présentation qui valorise l'unicité du positionnement (temple du plaisir, venez comme vous êtes), la taille exceptionnelle pour la Bretagne, les équipements remarquables (piscine avec écran géant, salle de mousse) et surtout la philosophie d'inclusivité totale et de respect sacré.",
   },
 
   disclaimer:
-    "Maquette illustrative non contractuelle, destinée à présenter une version moderne du site du Lokal.",
+    "Maquette illustrative non contractuelle, destinée à présenter une version moderne du site du Hot Box.",
 };
